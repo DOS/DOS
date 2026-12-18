@@ -1,96 +1,43 @@
-# DOS — Web3 Gaming Ecosystem
+# ⚠️ This Repository Is Archived & Deprecated
 
-> Onboarding the next billion gamers into Web3
+**DOS Chain documentation has moved to a single canonical source:**
 
-DOS is a high-speed, gas-free, AI-powered Layer-1 blockchain built on [Avalanche](https://www.avax.network/), purpose-built for Web3 gaming.
+- **Official Developer Documentation:** https://docs.doschain.com
+- **Main Website & Ecosystem Portal:** https://doschain.com
+- **AI Agent & Trust Hub:** https://doschain.com/agents · https://doschain.com/trust
+- **Machine-Readable Discovery:** https://doschain.com/llms.txt · https://doschain.com/llms-full.txt · https://doschain.com/.well-known/agent-card.json
 
-## Key Features
+> **Deprecation Warning:** This repository (`DOS/DOS`) was the legacy GitBook mirror for DOS Chain and is now **archived (read-only)**. The older files under `docs/` (including the deprecated Testnet RPC path `e4PHth8utBAPorg4sFRTaWmDfUWf9X8nAECczGx1BJVmYBv3A`) are **obsolete** and must not be used for new integrations, wallets, or validator deployments.
 
-- **Zero Gas Fees** — All whitelisted smart contract functions operate without gas costs
-- **Sub-Second Finality** — Transactions are confirmed instantly for real-time gameplay
-- **4,500+ TPS** — High throughput with potential for further scaling
-- **EVM Compatible** — Full compatibility with Ethereum tooling and smart contracts
-- **AI-Powered** — Smart wallets, risk detection, automated asset management, and NPC AI agents
-- **Cross-Chain** — Asset interoperability via Avalanche ICM and LayerZero
+---
 
-## Network Details
+## Canonical Network Specifications
 
-| | Mainnet | Testnet |
-|---|---------|---------|
-| **Chain ID** | 7979 | 3939 |
-| **RPC** | `https://main.doschain.com` | `https://test.doschain.com/ext/bc/e4PHth8utBAPorg4sFRTaWmDfUWf9X8nAECczGx1BJVmYBv3A/rpc` |
-| **Explorer** | [doscan.io](https://doscan.io) | [test.doscan.io](https://test.doscan.io) |
-| **Currency** | DOS | DOS |
+### DOS Chain Mainnet (`Chain ID: 7979` · `eip155:7979`)
 
-### Add to MetaMask
+| Resource | Canonical Value |
+| --- | --- |
+| **Primary RPC** | `https://main.doschain.com` |
+| **Archive RPC** | `https://main2.doschain.com` |
+| **Block Explorer** | https://doscan.io |
+| **Multisig Safe** | https://safe.doschain.com |
+| **WDOS (Wrapped Native)** | `0x1111111111111111111111111111111111111111` |
+| **USDC (ICTT Remote)** | `0x27b61572BD66B695DEa3fe2f11a08186134890e6` |
+| **EAS** | `0x79799066b2b5072E4B154Bedde14Dbc22caa0EA5` |
+| **ERC-8004 IdentityRegistry** | `0x69C9C3Fc38E584C0a31b33778D29B57FD1C6573D` |
 
-```
-Network Name: DOS Chain
-RPC URL: https://main.doschain.com
-Chain ID: 7979
-Currency Symbol: DOS
-Explorer: https://doscan.io
-```
+### DOS Chain Testnet (`Chain ID: 3939` · `eip155:3939`)
 
-## $DOS Token
+| Resource | Canonical Value |
+| --- | --- |
+| **Primary RPC** | `https://test.doschain.com/ext/bc/JASJZyVTWR7aviy4eY5yE8AVfdXtH33c1AinvzhLcVBARhcm9/rpc` |
+| **Block Explorer** | https://test.doscan.io |
+| **Faucet** | https://faucet.doschain.com |
+| **WDOS (Wrapped Native)** | `0x1111111111111111111111111111111111111111` |
+| **MockUSDC (EIP-3009)** | `0x26A857eF8257653aEdC5AF1eDbcf79b825695FD1` |
+| **EAS** | `0x393914754BfE6f08915eB4ec5321ADBD5Cff0EA5` |
+| **ERC-8004 IdentityRegistry** | `0xEA36182A9Ed207826A7856B7D03B7Ea3325F6f56` |
 
-The native token powering the DOS ecosystem:
+---
 
-- **Governance** — Participate in decentralized decision-making
-- **Staking & Rewards** — Validator incentives and community rewards
-- **Transaction Payments** — Unit of account across the ecosystem
-- **Ecosystem Funding** — Support development and growth
-- **Premium Features & AI Credits** — Access advanced AI-powered services
-
-## Ecosystem
-
-| Project | Description | Link |
-|---------|-------------|------|
-| **MetaDOS** | AAA Battle Royale game | [metados.gg](https://metados.gg) |
-| **OverMint** | Gasless NFT marketplace | [overmint.io](https://overmint.io) |
-| **DOScan** | Blockchain explorer | [doscan.io](https://doscan.io) |
-| **DOS.Me** | Web3 identity & account abstraction | [dos.me](https://dos.me) |
-| **DOSafe** | AI-powered Web3 wallet | — |
-| **DOSwap** | Cross-chain DEX | [doswap.io](https://doswap.io) |
-| **DOS Bridge** | Asset bridge portal | [bridge.doschain.com](https://bridge.doschain.com) |
-| **DOS Faucet** | Testnet faucet | [faucet.doschain.com](https://faucet.doschain.com) |
-
-## Games
-
-| Game | Platforms |
-|------|-----------|
-| MetaDOS | Steam, Xbox |
-| OverSpell | Steam, Xbox |
-| Heroes & Empires | Steam, Xbox |
-
-## Architecture
-
-DOS Chain runs as a dedicated Avalanche L1 (formerly Subnet) with:
-
-- **Consensus**: Avalanche Snowman consensus
-- **VM**: Subnet-EVM (EVM-compatible)
-- **Cross-chain messaging**: Avalanche ICM (Interchain Messaging)
-- **Validator model**: Proof of Authority (PoA) via ValidatorManager precompile
-
-## Developer Resources
-
-- **Documentation**: [docs.doschain.com](https://docs.doschain.com)
-- **Explorer**: [doscan.io](https://doscan.io)
-- **Faucet**: [faucet.doschain.com](https://faucet.doschain.com)
-- **Bridge**: [bridge.doschain.com](https://bridge.doschain.com)
-- **SDKs**: Unity, Unreal Engine (coming soon)
-
-## Partners
-
-Ava Labs · LayerZero · Openfort · ThirdWeb · Photon · Magna · Verichains · Halliday · Ramp · Heavy · CLS · Flash
-
-## Community
-
-- [Discord](https://discord.gg/DOS)
-- [Telegram](https://t.me/DOSChain)
-- [X (Twitter)](https://x.com/DOS_Chain)
-- Email: hi@doschain.com
-
-## License
-
-© 2026 DOS Labs. All rights reserved.
+For up-to-date quickstarts, Avalanche L1 (`AvalancheGo v1.15.3` / `Subnet-EVM`) validator operations, x402 v2 gasless payments, ERC-8004 agent identity, and Trust API references, visit **https://docs.doschain.com**.
